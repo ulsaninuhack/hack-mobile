@@ -4,7 +4,7 @@
 
 ## 시작 전
 
-1. `README.md`와 `docs/VOICE_CONTRACT.md`를 읽는다.
+1. `README.md`, `docs/VOICE_CONTRACT.md`, `docs/UI_UX_REVIEW_RUBRIC.md`를 읽는다.
 2. 메인 저장소의 최신 `voice/schema/voice-output.schema.json`을 확인한다.
 3. 서버 업로드 API가 실제로 병합됐는지 확인한다.
 4. 변경 전 `git status --short`로 다른 작업을 보존한다.
@@ -32,3 +32,8 @@
 - 라이브/실기기 테스트는 명시적 opt-in으로만 실행한다.
 - 완료 보고에서 헤드리스 검증과 실기기 검증을 분리한다.
 - 실제 기기에서 마이크와 접근성을 확인하기 전 음성 UX 완료를 주장하지 않는다.
+- 모든 UI 변경은 `docs/UI_UX_REVIEW_RUBRIC.md`를 따른다.
+- UI 문구를 바꾸기 전에 `npm run check:ui-copy`를 실행한다. 하드 금지 항목이 하나라도 검출되면 실패다.
+- 첫 UI 마일스톤 PR에서 글자 크기, 48px 터치 타깃, 가로 넘침, 대비, axe, 아이콘 라벨, 비색상 상태표시 자동 검사를 추가한다.
+- UI 마일스톤마다 Vercel Preview URL을 `docs/PROGRESS.md`와 `docs/HANDOFF.md`에 기록한다.
+- 자동 게이트 뒤 Claude가 390×844와 1440×900을 독립 검토하고, Codex가 punch-list를 수정한 뒤 재검토해야 완료다.
