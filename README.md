@@ -47,6 +47,8 @@
 
 세부 경계와 다음 구현 순서는 [`docs/VOICE_CONTRACT.md`](docs/VOICE_CONTRACT.md)를 따른다.
 
+모든 UI 변경은 [`docs/UI_UX_REVIEW_RUBRIC.md`](docs/UI_UX_REVIEW_RUBRIC.md)를 따라야 한다. 하드 금지 문구는 `npm run check:ui-copy`와 GitHub Actions로 검사하며, UI 마일스톤의 Preview URL과 Claude 독립 리뷰 상태는 [`docs/PROGRESS.md`](docs/PROGRESS.md)에 기록한다.
+
 ## 다음 구현 순서
 
 1. Expo 기반 React Native 프로젝트 초기화 및 접근성 기본값 설정
