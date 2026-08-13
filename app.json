@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "이웃연결단 연락업무",
+    "slug": "incheon-neighbor-connector-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "통화 결과를 음성으로 입력하려면 마이크 권한이 필요합니다."
+        }
+      ],
+      "expo-asset"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "kr.go.incheon.neighborconnector.demo"
+    },
+    "android": {
+      "package": "kr.go.incheon.neighborconnector.demo"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
