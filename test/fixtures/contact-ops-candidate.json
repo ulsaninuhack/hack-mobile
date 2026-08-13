@@ -1,0 +1,39 @@
+{
+  "schema_version": "contact-ops-observation-candidate/v1",
+  "synthetic": true,
+  "marker": "[합성]",
+  "case_id": "SYN-HH-2812551000-0001",
+  "surveyor_id": "연결단원 001",
+  "source_kind": "audio",
+  "transcript": "SYN-HH-2812551000-0001 연락은 됐고 이틀째 식사를 못 했대요.",
+  "contact_result": "connected_concern",
+  "observations": {
+    "관찰_6징후": {
+      "우편물_고지서_적체": false,
+      "악취_벌레": false,
+      "쓰레기_술병": false,
+      "인기척_없이_TV_불": false,
+      "외출_없음": false,
+      "연락_두절": false
+    },
+    "식사상태": "심각",
+    "위생상태": null,
+    "공과금_2개월_이상_체납": null,
+    "최근_건강_정신_괴로움": null,
+    "관계망_유무": null,
+    "연락_빈도": null
+  },
+  "free_text": "이틀째 식사를 못 함",
+  "critic": {
+    "missing_fields": ["위생상태"],
+    "contradictions": [],
+    "low_confidence_fields": ["위생상태"],
+    "warnings": []
+  },
+  "stripped_server_owned_fields": [
+    "contact_result.risk_score",
+    "contact_result.visit_recommended"
+  ],
+  "requires_user_confirmation": true,
+  "confirmed": false
+}
